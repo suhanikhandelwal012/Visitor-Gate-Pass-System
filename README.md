@@ -1,6 +1,6 @@
 # Visitor Gate Pass System (VGPS)
 
-A complete, database-driven web application built for a **B.Tech Internet and Web Technology (IWT)** mini project using **HTML5, CSS3, JavaScript, PHP, and MySQL (XAMPP)**.
+A complete, database-driven web application built using **HTML5, CSS3, JavaScript, PHP, and MySQL (XAMPP)**.
 
 The Visitor Gate Pass System digitizes institutional visitor registration, host approval workflows, printable digital gate pass generation, and main-gate security check-in/check-out logging.
 
